@@ -1,2 +1,2 @@
 * [Home](Home)
-* [Related Project (Repositories)](RelatedProjects)
+* [Related Projects](RelatedProjects)
